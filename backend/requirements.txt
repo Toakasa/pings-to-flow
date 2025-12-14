@@ -1,0 +1,17 @@
+python-multipart
+fastapi
+uvicorn[standard]
+
+pandas
+geopandas
+shapely
+fiona
+pyproj
+
+google-cloud-storage
+
+pydantic
+pydantic-settings   # REQUIRED for BaseSettings
+numpy
+
+pyarrow         # <-- REQUIRED FOR parquet
